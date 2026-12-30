@@ -1,13 +1,13 @@
 
-> medplum-fsh-profiles@5.3.1 build
+> medplum-fsh-profiles@5.3.2 build
 > npm run clean && npm run build:profiles
 
 
-> medplum-fsh-profiles@5.3.1 clean
+> medplum-fsh-profiles@5.3.2 clean
 > rimraf dist
 
 
-> medplum-fsh-profiles@5.3.1 build:profiles
+> medplum-fsh-profiles@5.3.2 build:profiles
 > sushi build src/profiles -o dist -s
 
 info  Running SUSHI v3.21.1 (implements FHIR Shorthand specification v3.0.0)
@@ -26,11 +26,11 @@ info  Attempting to download hl7.fhir.uv.tools.r4#1.3.1 from https://packages.fh
 info  Downloaded hl7.fhir.uv.tools.r4#1.3.1
 info  Cached hl7.fhir.uv.tools.r4#1.3.1 to /home/runner/.fhir/packages/hl7.fhir.uv.tools.r4#1.3.1
 info  Loaded hl7.fhir.uv.tools.r4#1.3.1 with 124 resources
-info  Resolved hl7.terminology.r4#latest to concrete version 7.5.0
-info  Attempting to download hl7.terminology.r4#7.5.0 from https://packages.fhir.org/hl7.terminology.r4/7.5.0
-info  Downloaded hl7.terminology.r4#7.5.0
-info  Cached hl7.terminology.r4#7.5.0 to /home/runner/.fhir/packages/hl7.terminology.r4#7.5.0
-info  Loaded hl7.terminology.r4#7.5.0 with 4220 resources
+info  Resolved hl7.terminology.r4#latest to concrete version 7.6.0
+info  Attempting to download hl7.terminology.r4#7.6.0 from https://packages.fhir.org/hl7.terminology.r4/7.6.0
+info  Downloaded hl7.terminology.r4#7.6.0
+info  Cached hl7.terminology.r4#7.6.0 to /home/runner/.fhir/packages/hl7.terminology.r4#7.6.0
+info  Loaded hl7.terminology.r4#7.6.0 with 4247 resources
 info  Attempting to download hl7.fhir.r4.core#4.0.1 from https://packages.fhir.org/hl7.fhir.r4.core/4.0.1
 info  Downloaded hl7.fhir.r4.core#4.0.1
 info  Cached hl7.fhir.r4.core#4.0.1 to /home/runner/.fhir/packages/hl7.fhir.r4.core#4.0.1
@@ -60,6 +60,6 @@ info  Exporting FSH definitions only. No IG related content will be exported.
 |  -------------------------------------------------------------  |
 |                                                                 |
 ===================================================================
-| You swim with the sharks!              0 Errors      0 Warnings |
+| You've turned the tide.                0 Errors      0 Warnings |
 ===================================================================
 
